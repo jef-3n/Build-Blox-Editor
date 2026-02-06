@@ -16,3 +16,4 @@ firebase-functions-debug.log
 # IDE
 .vscode
 .idea
+package-lock.json
